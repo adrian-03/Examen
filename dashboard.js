@@ -125,7 +125,11 @@ function render() {
   for (const [key, name, count] of [
     ['ticket', 'Entradas emitidas', tickets.length],
     ['person', 'Cupos libres', info.capacity - tickets.length],
-    ['ok', 'Ingresos', tickets.filter(t => t.checkedIn).length]
+    ['ok', 'Ingresos', (() => {
+      const checked = tickets.filter(t => t.checkedIn).length
+      const pct = tickets.length ? Math.round((checked * 100) / tickets.length) : 0
+      return checked + ' (' + pct + '%)'
+    })()]
   ]) {
     const item = el('div', 'stat ' + key)
     const value = el('div')

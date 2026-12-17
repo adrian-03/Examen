@@ -11,3 +11,6 @@ supabase/.temp/
 supabase/.branches/
 GUIA_COMPLETA.md
 GUIA_VIDEO.md
+
+.vercel
+.env*
