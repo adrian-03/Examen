@@ -1,0 +1,14 @@
+node_modules
+dist
+.git
+.github
+.vercel
+.env
+.env.*
+*.local
+*.log
+.DS_Store
+supabase
+*.test.mjs
+GUIA_COMPLETA.md
+GUIA_VIDEO.md
